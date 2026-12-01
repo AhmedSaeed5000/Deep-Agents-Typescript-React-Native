@@ -1,0 +1,25 @@
+{
+  "name": "deepagents-typescript-backend",
+  "private": true,
+  "type": "module",
+  "description": "ADDED: the Deep Agents (TypeScript) agents from the guide pages' TypeScript tabs, served by the LangGraph JS dev server (langgraph.json) on 8483. No React Native page says how to install or serve a TypeScript Deep Agent (FINDINGS.md #6). zod 3: @copilotkit/sdk-js 1.90.2 takes zod ^3 as a peer (FINDINGS.md minor note).",
+  "scripts": {
+    "dev": "langgraphjs dev --port 8483 --host 0.0.0.0 --no-browser"
+  },
+  "dependencies": {
+    "@copilotkit/sdk-js": "^1.90.2",
+    "@langchain/core": "^1.5.1",
+    "@langchain/langgraph": "^1.7.5",
+    "@langchain/openai": "^1.8.5",
+    "deepagents": "^1.17.1",
+    "langchain": "^1.6.8",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@langchain/langgraph-cli": "^1.8.1",
+    "@types/node": "^26.6.11"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

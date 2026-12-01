@@ -1,0 +1,12 @@
+{
+  "node_version": "20",
+  "dependencies": ["."],
+  "graphs": {
+    "frontend_tools": "./src/frontend-tools/agent.ts:agent",
+    "tool_rendering": "./src/tool-rendering/agent.ts:agent",
+    "shared_state": "./src/shared-state/agent.ts:agent",
+    "state_streaming": "./src/state-streaming/agent.ts:agent",
+    "interrupt": "./src/interrupt/agent.ts:agent"
+  },
+  "env": ".env"
+}
