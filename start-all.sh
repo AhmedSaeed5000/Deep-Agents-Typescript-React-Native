@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # CHANGED: starts the Deep Agents (TypeScript) + React Native harness on its harness ports (never 3000/8000).
-#   8480 Metro (doc: npx react-native start, default 8081); the app reaches it at 10.0.2.2:8480
-#   8481 the quickstart's Copilot Runtime (MyCopilotApp/server.ts, doc port 8200, its own PORT override)
-#   8482 page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Deep Agent
-#   8483 Deep Agents TypeScript agent server (backend/, `langgraphjs dev`, backend/langgraph.json),
+#   8650 Metro (doc: npx react-native start, default 8081); the app reaches it at 10.0.2.2:8650
+#   8651 the quickstart's Copilot Runtime (MyCopilotApp/server.ts, doc port 8200, its own PORT override)
+#   8652 page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Deep Agent
+#   8653 Deep Agents TypeScript agent server (backend/, `langgraphjs dev`, backend/langgraph.json),
 #        one graph per agent (no doc page says how to serve a TypeScript Deep Agent; health: /ok)
-#   8489 device mirror: started by the recorder itself (npm run record / npm run mirror), not here
+#   8659 device mirror: started by the recorder itself (npm run record / npm run mirror), not here
 # Usage: bash start-all.sh            servers + emulator (AVD $AVD, default qa_pixel) + install the app
 #        NO_EMU=1 bash start-all.sh   servers only (CI: the workflow boots the emulator)
 # Keys: backend/.env and MyCopilotApp/.env (OPENAI_API_KEY), written from 4-private/.env or by ci/write-env.sh.
@@ -20,11 +20,11 @@ if [ -z "${NO_EMU:-}" ] && ! "$ADB" devices | grep -q "emulator-"; then
 fi
 
 # ADDED: no page serves the agent; LangGraph JS dev server (backend/langgraph.json reads backend/.env)
-(cd backend && npx langgraphjs dev --port 8483 --host 0.0.0.0 --no-browser > ../logs/agents-8483.log 2>&1) &
+(cd backend && npx langgraphjs dev --port 8653 --host 0.0.0.0 --no-browser > ../logs/agents-8653.log 2>&1) &
 # Doc: export OPENAI_API_KEY=sk-... ; npx tsx server.ts
-(cd "$APP" && set -a && . ./.env && set +a && PORT=8481 npx tsx server.ts > ../logs/runtime-8481.log 2>&1) &
-(cd "$APP" && PORT=8482 npx tsx runtime/pages-server.ts > ../logs/runtime-8482.log 2>&1) &
-(cd "$APP" && npx react-native start --port 8480 > ../logs/metro-8480.log 2>&1) &
+(cd "$APP" && set -a && . ./.env && set +a && PORT=8651 npx tsx server.ts > ../logs/runtime-8651.log 2>&1) &
+(cd "$APP" && PORT=8652 npx tsx runtime/pages-server.ts > ../logs/runtime-8652.log 2>&1) &
+(cd "$APP" && npx react-native start --port 8650 > ../logs/metro-8650.log 2>&1) &
 
 if [ -z "${NO_EMU:-}" ]; then
   "$ADB" wait-for-device
@@ -37,8 +37,8 @@ if [ -z "${NO_EMU:-}" ]; then
     echo "no APK yet: bash tools/build-apk.sh"
   fi
   # The APK's dev server host = Metro on the host machine.
-  "$ADB" shell "run-as com.mycopilotapp.dpats sh -c 'mkdir -p shared_prefs && echo \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\" standalone=\\\"yes\\\" ?><map><string name=\\\"debug_http_host\\\">10.0.2.2:8480</string></map>\" > shared_prefs/com.mycopilotapp.dpats_preferences.xml'"
-  "$ADB" reverse tcp:8480 tcp:8480 || true
+  "$ADB" shell "run-as com.mycopilotapp.dpats sh -c 'mkdir -p shared_prefs && echo \"<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\" standalone=\\\"yes\\\" ?><map><string name=\\\"debug_http_host\\\">10.0.2.2:8650</string></map>\" > shared_prefs/com.mycopilotapp.dpats_preferences.xml'"
+  "$ADB" reverse tcp:8650 tcp:8650 || true
   echo "app ready; open a page: adb shell am start -a android.intent.action.VIEW -d copilotqa://page/<id> com.mycopilotapp.dpats"
 fi
 wait

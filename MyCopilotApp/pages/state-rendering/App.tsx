@@ -3,7 +3,7 @@ import { CopilotKitProvider } from "@copilotkit/react-native/headless";
 import { CopilotChat } from "@copilotkit/react-native/components";
 import { ResearchProgress } from "./src/ResearchProgress";
 
-const runtimeUrl = "http://10.0.2.2:8482/state-rendering/api/copilotkit"; // CHANGED: emulator host 10.0.2.2 and harness port (doc: localhost:8200)
+const runtimeUrl = "http://10.0.2.2:8652/state-rendering/api/copilotkit"; // CHANGED: emulator host 10.0.2.2 and harness port (doc: localhost:8200)
 
 export default function App() {
   return (

@@ -19,11 +19,11 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **8480**: Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8480
-  - **8481**: quickstart Copilot Runtime (MyCopilotApp/server.ts)
-  - **8482**: page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with an agent
-  - **8483**: Deep Agents TypeScript agent server (backend/, Node), one graph per agent
-  - **8489**: device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window
+  - **8650**: Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8650
+  - **8651**: quickstart Copilot Runtime (MyCopilotApp/server.ts)
+  - **8652**: page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with an agent
+  - **8653**: Deep Agents TypeScript agent server (`langgraphjs dev`, backend/langgraph.json), one graph per agent
+  - **8659**: device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window
 - Keys: `OPENAI_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - The app is `MyCopilotApp/` (React Native CLI, Android). Each doc page is a screen in `MyCopilotApp/pages/<id>/`, opened with the deep link `copilotqa://page/<id>` (harness router `MyCopilotApp/App.tsx`).
 - The recorder films the doc and the code in Chromium and the demo on the Android emulator: `autorecorder/actions/android-mirror.ts` (started by `npm run record`) shows the screen in the demo window and `autorecorder/actions/android.actions.ts` drives the app over adb.
