@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-12-01",
+ "savedAt": "2026-12-02",
  "pages": [
   {
    "url": "/react-native/deepagents",
@@ -123,6 +123,16 @@
    "group": "Interactivity > Human-in-the-loop"
   },
   {
+   "url": "/react-native/deepagents/inspector",
+   "name": "Inspector",
+   "group": "Backend > Debugging"
+  },
+  {
+   "url": "/react-native/deepagents/vs-code-extension",
+   "name": "VS Code Extension",
+   "group": "Backend > Debugging"
+  },
+  {
    "url": "/react-native/deepagents/backend/copilot-runtime",
    "name": "Copilot Runtime",
    "group": "Backend > Runtime"
@@ -166,16 +176,6 @@
    "url": "/react-native/deepagents/runtime-server-adapter",
    "name": "Deploy to any runtime",
    "group": "Backend > Runtime"
-  },
-  {
-   "url": "/react-native/deepagents/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
-  },
-  {
-   "url": "/react-native/deepagents/vs-code-extension",
-   "name": "VS Code Extension",
-   "group": "Backend > Debugging"
   }
  ]
 }

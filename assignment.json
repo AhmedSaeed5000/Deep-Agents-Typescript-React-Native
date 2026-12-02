@@ -33,13 +33,14 @@
    "group": null,
    "child": false,
    "docPath": "quickstart",
-   "reachable": "sidebar",
+   "reachable": "in-content",
    "status": "✅",
    "findings": [
     6
    ],
    "notes": [
-    "Status doc: ⚠️ Working, but built-in-agent is configured in server.ts (owner: ⚠️ Working is filmed as ✅, minor note)."
+    "Status doc: ⚠️ Working, but built-in-agent is configured in server.ts (owner: ⚠️ Working is filmed as ✅, minor note).",
+    "Reachability: no longer in the sidebar (drift 2026-12-02); linked from generative-ui/tool-rendering and human-in-the-loop."
    ],
    "links": []
   },
