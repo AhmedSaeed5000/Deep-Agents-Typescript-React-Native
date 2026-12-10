@@ -2,6 +2,18 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-10 (nav)
+
+- sidebar: added none; removed /react-native/deepagents/webmcp, /react-native/deepagents/inspector
+
+## 2026-12-10 (human-in-the-loop/governed-actions, multi-agent/subagents, quickstart, shared-state/agent-readonly, shared-state/streaming)
+
+- multi-agent/subagents: MEDIUM structure, banner (+1 / -1)
+- shared-state/streaming: LOW prose (+2 / -2)
+- human-in-the-loop/governed-actions: LOW prose (+1 / -1)
+- shared-state/agent-readonly: LOW prose (+1 / -1)
+- quickstart: LOW prose (+1 / -1)
+
 ## 2026-12-01
 
 - custom-look-and-feel/headless-ui: NEW new (+197 / -0)

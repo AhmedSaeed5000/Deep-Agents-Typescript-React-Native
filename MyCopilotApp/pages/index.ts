@@ -20,7 +20,6 @@ export const PAGE_APPS: Record<string, () => ComponentType> = {
   "use-interrupt": () => require("./use-interrupt/App").default,
   "headless-interrupts": () => require("./headless-interrupts/App").default,
   "governed-actions": () => require("./governed-actions/App").default,
-  "webmcp": () => require("./webmcp/App").default,
   "subagents": () => require("./subagents/App").default,
   "programmatic-control": () => require("./programmatic-control/App").default,
 };

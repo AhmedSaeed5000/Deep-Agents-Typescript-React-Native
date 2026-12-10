@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/react-native/deepagents, TypeScript tab only. Statuses and results come from the team's status document ("Deep Agents TS React Native Guides"); this harness was not probed. Entries quote that document's reason and the doc text.
 
-Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, `@ag-ui/langgraph` 0.0.47, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned, see #17), `zod` 3.25.76 · backend: `deepagents` 1.17.1, `langchain` 1.6.8, `@langchain/langgraph` 1.7.5, `@langchain/core` 1.5.1, `@langchain/openai` 1.8.5, `@copilotkit/sdk-js` 1.90.2, `@langchain/langgraph-cli` 1.8.1, `zod` 3.25.76 · Node 24.21.0, npm 11.19.0 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-01.
+Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/client` 1.0.5, `@ag-ui/langgraph` 0.0.47, React Native 0.88.1 (React Native CLI), React 19.3.0, Expo 58.0.26 (Expo modules), `react-native-streamdown` 0.3.0, `react-native-worklets` 0.14.0, `@babel/core` 7.29.13 (pinned, see #17), `zod` 3.25.76 · backend: `deepagents` 1.17.1, `langchain` 1.6.8, `@langchain/langgraph` 1.7.5, `@langchain/core` 1.5.1, `@langchain/openai` 1.8.5, `@copilotkit/sdk-js` 1.90.2, `@langchain/langgraph-cli` 1.8.1, `zod` 3.25.76 · Node 24.21.0, npm 11.19.0 · Android emulator (x86_64) · Microsoft Windows 11 Pro · docs snapshot 2026-12-10.
 
 ## Dev blockers
 
@@ -26,6 +26,7 @@ Stack: `@copilotkit/react-native` 1.90.2, `@copilotkit/runtime` 1.90.2, `@ag-ui/
 
 **#4** The page's feature does nothing on React Native: "React Native does not expose `document.modelContext`, so WebMCP registration is a no-op there." Its only code (`webmcp.ts`) is browser code, and `searchOrders` is never defined.
 - **Result (status document):** "No-Op on React Native".
+- **Page gone (docs 2026-12-10):** out of the sidebar, and its URL redirects to the quickstart. Kept until the owner closes it.
 
 ### [Sub-agents](https://docs.copilotkit.ai/react-native/deepagents/multi-agent/subagents)
 

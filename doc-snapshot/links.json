@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-12-02",
+ "savedAt": "2026-12-10",
  "pages": {
   "/react-native/deepagents/generative-ui": [
    "/react-native/deepagents/custom-look-and-feel/headless-ui",
@@ -20,14 +20,10 @@
    "/react-native/deepagents/shared-state",
    "/react-native/deepagents/shared-state/streaming"
   ],
-  "/react-native/deepagents/webmcp": [
-   "/react-native/deepagents/frontend-tools"
-  ],
   "/react-native/deepagents": [
    "/react-native/deepagents/backend/copilot-runtime",
    "/react-native/deepagents/build-with-agents",
-   "/react-native/deepagents/cli",
-   "/react-native/deepagents/inspector"
+   "/react-native/deepagents/cli"
   ],
   "/react-native/deepagents/telemetry": [],
   "/react-native/deepagents/custom-look-and-feel/markdown": [
@@ -133,8 +129,7 @@
   "/react-native/deepagents/quickstart": [
    "/react-native/deepagents/backend/copilot-runtime",
    "/react-native/deepagents/build-with-agents",
-   "/react-native/deepagents/cli",
-   "/react-native/deepagents/inspector"
+   "/react-native/deepagents/cli"
   ]
  }
 }

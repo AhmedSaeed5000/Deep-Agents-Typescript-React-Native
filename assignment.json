@@ -319,13 +319,14 @@
    "group": "Interactivity",
    "child": false,
    "docPath": "webmcp",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "❌",
    "findings": [
     4
    ],
    "notes": [
-    "Issue: no-op on React Native (status doc)."
+    "Issue: no-op on React Native (status doc).",
+    "Page gone (drift 2026-12-10): removed from the sidebar, its URL redirects to the quickstart; route removed. Row and #4 kept until the owner decides."
    ],
    "links": []
   },
@@ -371,7 +372,7 @@
    "group": "Debugging",
    "child": false,
    "docPath": "inspector",
-   "reachable": "sidebar",
+   "reachable": "none",
    "status": "N/A",
    "findings": [],
    "notes": [],

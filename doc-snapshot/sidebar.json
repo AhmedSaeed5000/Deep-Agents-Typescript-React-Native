@@ -1,6 +1,6 @@
 {
  "root": "react-native/deepagents",
- "savedAt": "2026-12-02",
+ "savedAt": "2026-12-10",
  "pages": [
   {
    "url": "/react-native/deepagents",
@@ -26,11 +26,6 @@
    "url": "/react-native/deepagents/generative-ui",
    "name": "Overview",
    "group": "Generative UI"
-  },
-  {
-   "url": "/react-native/deepagents/webmcp",
-   "name": "WebMCP",
-   "group": "Interactivity > Human-in-the-loop"
   },
   {
    "url": "/react-native/deepagents/multi-agent/subagents",
@@ -121,11 +116,6 @@
    "url": "/react-native/deepagents/human-in-the-loop/governed-actions",
    "name": "Governed Action Approval UI",
    "group": "Interactivity > Human-in-the-loop"
-  },
-  {
-   "url": "/react-native/deepagents/inspector",
-   "name": "Inspector",
-   "group": "Backend > Debugging"
   },
   {
    "url": "/react-native/deepagents/vs-code-extension",

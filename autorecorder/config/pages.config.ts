@@ -5,7 +5,7 @@
  * on the emulator (copilotqa://page/<id>) and the demo window (actions/android-mirror.ts) shows it.
  * Prompts, send labels and extra steps come from tools/probe-prompts.json at take time.
  * Not registered (built, not filmed: ❌ or N/A in assignment.json): State Rendering, State Streaming,
- * Governed Action Approval UI, WebMCP, Sub-agents, Programmatic Control.
+ * Governed Action Approval UI, Sub-agents, Programmatic Control.
  */
 import { definePages } from '../core/types';
 
